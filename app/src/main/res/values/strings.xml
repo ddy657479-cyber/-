@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">تاج المعرفة</string>
+    <string name="app_subtitle">موسوعة التحدّي الثقافي</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_stages">المراحل</string>
+    <string name="nav_riddles">الألغاز</string>
+    <string name="nav_stats">إنجازاتي</string>
+
+    <!-- Difficulty tiers -->
+    <string name="tier_easy">سهل</string>
+    <string name="tier_medium">متوسط</string>
+    <string name="tier_hard">صعب</string>
+    <string name="tier_very_hard">صعب جداً</string>
+    <string name="tier_master">ماستر</string>
+    <string name="tier_ultra">أولترا</string>
+    <string name="tier_easy_desc">معلومات عامة ممتعة لبداية واثقة</string>
+    <string name="tier_medium_desc">تحديات ثقافية وعلمية متنوّعة</string>
+    <string name="tier_hard_desc">أسئلة نخبوية دقيقة لأبطال المعرفة</string>
+    <string name="tier_very_hard_desc">منافسة فكرية شرسة لذوي الخبرة</string>
+    <string name="tier_master_desc">مستوى الخبراء والعلماء المتمرّسين</string>
+    <string name="tier_ultra_desc">أسئلة مستحيلة لقمّة العباقرة فقط</string>
+
+    <!-- Home -->
+    <string name="hero_badge">تحدّي المعرفة الملكي</string>
+    <string name="hero_title">اختبر ذكاءك عبر 600 سؤال</string>
+    <string name="hero_cta_continue">متابعة التحدّي</string>
+    <string name="quick_mix_title">تحدّي عشوائي سريع</string>
+    <string name="quick_mix_subtitle">12 سؤالاً مختلطاً من المستويات الستة</string>
+    <string name="quick_mix_subtitle_unlocked">12 سؤالاً مختلطاً من المستويات المفتوحة</string>
+    <string name="tier_locked_hint_format">أكمل جميع مراحل «%1$s» لفتح مستوى «%2$s»</string>
+    <string name="tier_locked_short_format">أكمل «%1$s» لفتحه</string>
+    <string name="result_unlocked_tier_format">تم فتح مستوى «%1$s»!</string>
+    <string name="result_open_next_tier_format">ابدأ مستوى «%1$s»</string>
+    <string name="result_unlocked_riddle_tier_format">تم فتح ألغاز مستوى «%1$s»!</string>
+    <string name="result_open_next_riddle_tier_format">ابدأ ألغاز «%1$s»</string>
+    <string name="choose_level_heading">اختر مستوى التحدّي</string>
+    <string name="total_progress_label">التقدّم الكلّي</string>
+    <string name="questions_count_format">%1$d سؤال</string>
+    <string name="stages_count_format">%1$d مراحل</string>
+    <string name="points_label">نقطة</string>
+    <string name="stars_label">نجمة</string>
+    <string name="streak_label">سلسلة</string>
+
+    <!-- Riddles -->
+    <string name="riddles_screen_title">الألغاز الذكية</string>
+    <string name="riddles_count_format">%1$d لغز مصوّر وذكي</string>
+    <string name="riddles_hero_title">تحدّي الصور والألغاز</string>
+    <string name="riddles_hero_subtitle">ألغاز بصرية مرسومة وأحاجٍ منطقية وحسابية عبر المستويات الستة</string>
+    <string name="riddles_visual_pill">ألغاز مصوّرة</string>
+    <string name="riddles_classic_pill">منطق وحساب</string>
+    <string name="riddles_quick_mix_cta">تحدّي ألغاز عشوائي</string>
+    <string name="riddles_all_tiers_heading">تقدّمك في مستويات الألغاز</string>
+    <string name="riddle_retry_cta">إعادة اللغز</string>
+    <string name="question_retry_cta">إعادة السؤال</string>
+    <string name="retry_hint_riddle">أخطأت في هذا اللغز — أعد المحاولة الآن لتتقنه أو اعرض الحل.</string>
+    <string name="retry_hint_question">أخطأت في هذا السؤال — أعد المحاولة الآن لتتقنه أو اعرض الحل.</string>
+    <string name="reveal_solution_continue">إظهار الحل والمتابعة</string>
+
+    <!-- Stages -->
+    <string name="stages_screen_title">خريطة المراحل</string>
+    <string name="stage_label_format">المرحلة %1$d</string>
+    <string name="stage_royal_label">المرحلة الملكية</string>
+    <string name="stage_locked_hint">أكمل المرحلة السابقة لفتحها</string>
+    <string name="stage_best_score_format">أفضل نتيجة: %1$d</string>
+    <string name="stage_start">ابدأ</string>
+    <string name="stage_replay">إعادة</string>
+
+    <!-- Quiz -->
+    <string name="lifeline_fifty">حذف إجابتين</string>
+    <string name="lifeline_skip">تخطّي</string>
+    <string name="lifeline_time">+15 ثانية</string>
+    <string name="correct_title">إجابة رائعة!</string>
+    <string name="wrong_title">إجابة غير صحيحة</string>
+    <string name="timeout_title">انتهى الوقت!</string>
+    <string name="next_question">السؤال التالي</string>
+    <string name="next_riddle">اللغز التالي</string>
+    <string name="show_results">عرض النتيجة</string>
+    <string name="exit_quiz_title">مغادرة الجولة؟</string>
+    <string name="exit_quiz_body">سيتم فقدان تقدّم هذه الجولة الحالية ولن تُحتسب نقاطها.</string>
+    <string name="confirm_exit">مغادرة</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- Results -->
+    <string name="result_victory">أداء أسطوري!</string>
+    <string name="result_great">عمل ممتاز!</string>
+    <string name="result_passed">اجتزت المرحلة!</string>
+    <string name="result_try_again">حاول مرة أخرى</string>
+    <string name="result_next_stage">المرحلة التالية</string>
+    <string name="result_next_riddle_stage">مرحلة الألغاز التالية</string>
+    <string name="result_retry">إعادة المحاولة</string>
+    <string name="result_retry_riddles">إعادة الألغاز</string>
+    <string name="result_retry_quiz">إعادة الاختبار</string>
+    <string name="result_back_stages">العودة للمراحل</string>
+    <string name="result_back_riddles">العودة للألغاز</string>
+    <string name="result_review_answers">مراجعة الإجابات</string>
+    <string name="result_accuracy">الدقة</string>
+    <string name="result_score">النقاط</string>
+    <string name="result_correct">صحيحة</string>
+    <string name="result_wrong">خاطئة</string>
+    <string name="result_streak">أفضل سلسلة</string>
+    <string name="result_unlocked_next">تم فتح المرحلة التالية!</string>
+    <string name="result_your_answer">إجابتك:</string>
+    <string name="result_correct_answer">الإجابة الصحيحة:</string>
+    <string name="result_skipped">تم التخطّي</string>
+
+    <!-- Stats & Achievements -->
+    <string name="stats_title">إنجازاتي</string>
+    <string name="stats_accuracy_label">نسبة الدقة</string>
+    <string name="stats_answered">سؤال مجاب</string>
+    <string name="stats_best_streak">أعلى سلسلة</string>
+    <string name="stats_total_xp">مجموع النقاط</string>
+    <string name="stats_stars_earned">النجوم المحققة</string>
+    <string name="stats_mastery_heading">إتقان المستويات</string>
+    <string name="stats_achievements_heading">الأوسمة الملكية</string>
+    <string name="stats_settings_heading">الإعدادات</string>
+    <string name="setting_sound">المؤثرات الصوتية</string>
+    <string name="setting_haptics">الاهتزاز التفاعلي</string>
+    <string name="setting_reset">إعادة ضبط التقدّم</string>
+    <string name="reset_dialog_title">إعادة ضبط جميع البيانات؟</string>
+    <string name="reset_dialog_body">سيتم مسح جميع النجوم والنتائج وإعادة قفل المراحل من البداية.</string>
+    <string name="reset_confirm">مسح التقدّم</string>
+    <string name="unlocked_badge">مفتوح</string>
+    <string name="locked_badge">مغلق</string>
+
+    <!-- Accessibility -->
+    <string name="cd_back">رجوع</string>
+    <string name="cd_close">إغلاق</string>
+    <string name="cd_hero_art">شعار تاج المعرفة الذهبي</string>
+    <string name="cd_tier_art">صورة مستوى %1$s</string>
+    <string name="cd_sound_toggle">تبديل المؤثرات الصوتية</string>
+    <string name="cd_haptics_toggle">تبديل الاهتزاز التفاعلي</string>
+</resources>

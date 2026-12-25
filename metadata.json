@@ -1,0 +1,6 @@
+{
+  "name": "تاج المعرفة",
+  "description": "مسابقة ثقافية عربية فاخرة تضم 1212 سؤالاً عبر 120 مرحلة في 6 مستويات: سهل، متوسط، صعب، صعب جداً، ماستر، وأولترا.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
